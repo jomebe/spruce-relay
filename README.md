@@ -4,7 +4,7 @@
 
 [Watch the 20-second gameplay demo](https://github.com/jomebe/spruce-relay/releases/download/v0.4.0-beta.1/Spruce-Relay.mp4) · [Download the free Windows beta](https://github.com/jomebe/spruce-relay/releases/download/v0.4.0-beta.1/Spruce-Relay-0.4.0-beta.1.zip)
 
-![In-game footage showing the Gather 3 logs task](preview.jpg)
+![Recorded gameplay with a scripted planner reply showing the Gather 3 logs task](gameplay.gif)
 
 ## Start small
 
