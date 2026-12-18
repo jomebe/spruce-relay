@@ -2,9 +2,9 @@
 
 **One player. Two turns.** Hand a short survival task to an AI copilot, then take control back. You share one Minecraft Java character and inventory. No second account or LAN session is needed.
 
-[Watch the 20-second gameplay demo](https://github.com/jomebe/spruce-relay/releases/download/v0.4.0-beta.1/Spruce-Relay.mp4) · [Download the free Windows beta](https://github.com/jomebe/spruce-relay/releases/download/v0.4.0-beta.1/Spruce-Relay-0.4.0-beta.1.zip)
+[Watch the 20-second gameplay demo](https://github.com/jomebe/spruce-relay/releases/download/v0.4.0-beta.2/Spruce-Relay-Live.mp4) · [Download the free Windows beta](https://github.com/jomebe/spruce-relay/releases/download/v0.4.0-beta.2/Spruce-Relay-0.4.0-beta.2.zip)
 
-![Recorded gameplay with a scripted planner reply showing the Gather 3 logs task](gameplay.gif)
+![Live OpenRouter task and gameplay](live.gif)
 
 ## Start small
 
@@ -16,7 +16,9 @@ Try this in a disposable single-player survival world, near a tree and away from
 
 ### What the demo shows
 
-Real footage from an isolated 26.3 world, edited for time. A scripted planner response supplied the three-log goal. The game controller moved and collected three spruce logs. A second task was stopped. The recording does not demonstrate a live OpenRouter response. The released engine contains no scripted provider or shared key.
+A live OpenRouter response turned “Gather 2 more spruce logs, then craft a crafting table” into two goals. The game was paused, so we resumed the plan from F7. The controller gathered two logs, crafted four planks and finished the table in a private 26.3 test world. The 20-second edit shortens the wait. The updated engine rejects new goals at the pause menu before spending a model call. The Fabric JAR remains at 0.4.0-beta.1.
+
+[Support the creator](https://buymeacoffee.com/donghwa707e) if you like the project. Donations are entirely optional and never unlock features. The download is free.
 
 ## Windows setup
 
@@ -34,7 +36,7 @@ Real footage from an isolated 26.3 world, edited for time. A scripted planner re
 
 The key stays in your local environment and is sent to OpenRouter for authentication. Planning sends the command, recent conversation, task context and selected game state such as coordinates, inventory, health and nearby threats to OpenRouter and the selected model provider. Never enter personal information. Local activity and session records can contain world information. Never publish .env, .runtime, logs or config/relaycraft-token.txt.
 
-Private single-player only. External servers and LAN hosting are excluded. Test on a backup, especially when two worlds share a display name. Some diagnostic messages remain in Korean. English and Korean goal text is supported by the planner prompt. End-to-end live provider behavior, all crafting recipes, complex navigation, and recovery after death are unverified. Full speedruns and automated enchanted netherite progression are incomplete. This beta uses Baritone for pathfinding, including information beyond the current view. No guarantee of autonomous survival.
+Private single-player only. External servers and LAN hosting are excluded. Test on a backup, especially when two worlds share a display name. Some diagnostic messages remain in Korean. English and Korean goal text is supported by the planner prompt. The live test covers one two-step command. Other recipes, complex navigation and recovery after death are not fully verified. Full speedruns and automated enchanted netherite progression are incomplete. This beta uses Baritone for pathfinding, including information beyond the current view. No guarantee of autonomous survival.
 
 To uninstall, close the game and the local engine. Remove spruce-relay-0.4.0-beta.1.jar and config/relaycraft-token.txt from the selected profile. Remove Baritone only if no other mod needs it. Remove the extracted folder after saving anything you need. Revoke the dedicated key in OpenRouter.
 
@@ -42,6 +44,6 @@ To uninstall, close the game and the local engine. Remove spruce-relay-0.4.0-bet
 
 개인용 Fabric 26.3 프로필에서 사용하세요. 게임을 종료한 뒤 ZIP 압축을 풀고 setup.cmd를 실행합니다. 별도 프로필은 위 예시처럼 게임 폴더를 지정하세요. 생성된 .env에 본인의 OpenRouter 키를 입력하고 start.cmd를 실행한 뒤 게임을 여세요. 새 싱글플레이 월드에서 F7로 “나무 3개 캐와”를 입력하고 F8로 중지합니다. 모델 사용료가 발생할 수 있으며 월드 변경과 아이템 손실이 가능합니다.
 
-Built with AI assistance. Report reproducible bugs through GitHub Issues without private logs. Nanum Gothic license included in the mod assets. Baritone is downloaded separately from its publisher. No game files, account details or worlds are distributed.
+The code and documentation were created primarily by generative AI with human direction and testing. The game footage is recorded gameplay. Report reproducible bugs through GitHub Issues without private logs. Nanum Gothic license included in the mod assets. Baritone is downloaded separately from its publisher. No game files, account details or worlds are distributed.
 
 **NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**
